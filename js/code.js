@@ -1,1 +1,1 @@
-console.log("Hello from code.js");
+console.log("Toinen muutos");
